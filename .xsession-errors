@@ -60,3 +60,16 @@ Debug: Selected layout 'terminal'
 Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
 Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
 Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+00:15:54.214 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 26ms, your system is too slow
+
+00:16:33.669 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 23ms, your system is too slow
+
