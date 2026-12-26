@@ -1,0 +1,196 @@
+Xsession: X session started for ken at Sat 19 Dec 14:55:34 JST 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+xrdb: Can't open display ''
+xhost:  unable to open display ""
+dbus-update-activation-environment: setting USER=ken
+dbus-update-activation-environment: setting TEXTDOMAIN=pam_chksshpwd
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=wayland
+dbus-update-activation-environment: setting HOME=/home/ken
+dbus-update-activation-environment: setting DESKTOP_SESSION=rpd-labwc
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting LOGNAME=ken
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting LANG=en_GB.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=rpd-labwc
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm-data/ken
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting GDMSESSION=rpd-labwc
+dbus-update-activation-environment: setting NO_AT_BRIDGE=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting PWD=/home/ken
+00:00:00.269 [ERROR] [../src/config/rcxml.c:1253] <snapping><range> is deprecated. Use <snapping><range inner="" outer=""> instead.
+00:00:00.276 [ERROR] [../src/config/rcxml.c:1324] <windowSwitcher show="" /> is deprecated. Use <windowSwitcher><osd show="" />
+00:00:00.276 [ERROR] [../src/config/rcxml.c:1348] <windowSwitcher allWorkspaces="" /> is deprecated. Use <action name="NextWindow" workspace=""> instead.
+no profile matched
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+Monitoring Wayland compositor socket: /run/user/1000/wayland-0
+Connected to Wayland compositor
+Waiting for Wayland compositor to close...
+
+(polkit-mate-authentication-agent-1:1150): GLib-CRITICAL **: 14:55:41.558: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:1150): polkit-mate-1-WARNING **: 14:55:41.564: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+
+** (squeekboard:1136): WARNING **: 14:55:41.820: Could not register to session manager: Cannot invoke method; proxy is for the well-known name “org.gnome.SessionManager” without an owner, and proxy was constructed with the G_DBUS_PROXY_FLAGS_DO_NOT_AUTO_START flag
+
+** Message: 14:55:48.874: batt: battery 0 not found
+** Message: 14:55:50.092: up: No network connection - polling...
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/jp.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+** Message: 14:56:50.810: up: No network connection - polling...
+** Message: 14:57:50.815: up: No network connection - polling...
+** Message: 14:58:50.810: up: No network connection - polling...
+** Message: 14:59:50.810: up: No network connection - polling...
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/jp.yaml"
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/jp.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+** Message: 15:00:50.815: up: No network connection - polling...
+00:06:00.622 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 26ms, your system is too slow
+
+** Message: 15:01:50.814: up: No network connection - polling...
+00:06:26.839 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 23ms, your system is too slow
+
+** Message: 15:02:50.815: up: No network connection - polling...
+00:07:28.706 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 26ms, your system is too slow
+
+00:07:44.722 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 26ms, your system is too slow
+
+** Message: 15:03:50.815: up: No network connection - polling...
+** Message: 15:04:50.812: up: No network connection - polling...
+Debug: Current Layout jp
+Debug: Selected layout 'emoji'
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/emoji/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: emoji/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/emoji/us.yaml"
+Debug: Current Layout emoji
+Debug: Selected layout 'terminal'
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Current Layout terminal
+** Message: 15:05:50.810: up: No network connection - polling...
+00:10:24.085 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 25ms, your system is too slow
+
+00:10:24.085 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: WARNING: log rate limit exceeded (5 msgs per 60min). Discarding future messages.
+
+** Message: 15:06:50.815: up: No network connection - polling...
+** Message: 15:07:50.815: up: No network connection - polling...
+** Message: 15:08:50.810: up: No network connection - polling...
+** Message: 15:09:50.810: up: No network connection - polling...
+** Message: 15:10:50.814: up: No network connection - polling...
+** Message: 15:11:50.813: up: No network connection - polling...
+** Message: 15:12:50.810: up: No network connection - polling...
+** Message: 15:13:50.815: up: No network connection - polling...
+** Message: 15:14:50.810: up: No network connection - polling...
+** Message: 15:15:50.812: up: No network connection - polling...
+** Message: 15:16:50.810: up: No network connection - polling...
+** Message: 15:17:50.810: up: No network connection - polling...
+** Message: 15:18:50.815: up: No network connection - polling...
+** Message: 15:19:50.815: up: No network connection - polling...
+** Message: 15:20:50.809: up: No network connection - polling...
+** Message: 15:21:50.812: up: No network connection - polling...
+** Message: 15:22:50.815: up: No network connection - polling...
+** Message: 15:23:50.810: up: No network connection - polling...
+** Message: 15:24:50.815: up: No network connection - polling...
+** Message: 15:25:50.815: up: No network connection - polling...
+** Message: 15:26:50.815: up: No network connection - polling...
+** Message: 15:27:50.815: up: No network connection - polling...
+** Message: 15:28:50.815: up: No network connection - polling...
+** Message: 15:29:50.815: up: No network connection - polling...
+** Message: 15:30:50.814: up: No network connection - polling...
+** Message: 15:31:50.815: up: No network connection - polling...
+** Message: 15:32:50.815: up: No network connection - polling...
+** Message: 15:33:50.810: up: No network connection - polling...
+** Message: 15:34:50.815: up: No network connection - polling...
+** Message: 15:35:50.815: up: No network connection - polling...
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+** Message: 15:36:50.815: up: No network connection - polling...
+** Message: 15:37:00.738: No keyring secrets found for aterm-9c0180/802-11-wireless-security; asking user.
+
+(wf-panel-pi:1161): GLib-GObject-CRITICAL **: 15:37:02.222: g_type_instance_get_private: assertion 'instance != NULL && instance->g_class != NULL' failed
+Segmentation fault
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+** Message: 15:37:04.960: batt: battery 0 not found
+** Message: 15:37:06.042: up: Checking for updates
+** Message: 15:37:19.671: up: Error updating cache - W: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. OpenPGP signature verification failed: http://deb.debian.org/debian trixie-updates InRelease: Sub-process /usr/bin/sqv returned an error code (1), error message is: Verifying signature:            Not live until 2026-12-22T07:44:49Z Verifying signature:            Not live until 2026-12-22T07:45:01Z
+E: http://deb.debian.org/debian trixie-updates InRelease is not (yet) available (Sub-process /usr/bin/sqv returned an error code (1), error message is: Verifying signature:            Not live until 2026-12-22T07:44:49Z Verifying signature:            Not live until 2026-12-22T07:45:01Z)
+W: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. OpenPGP signature verification failed: http://deb.debian.org/debian-security trixie-security InRelease: Sub-process /usr/bin/sqv returned an error code (1), error message is: Verifying signature:            Not live until 2026-12-22T09:24:22Z Verifying signature:            Not live until 2026-12-22T09:24:22Z
+E: http://deb.debian.org/debian-security trixie-security InRelease is not (yet) available (Sub-process /usr/bin/sqv returned an error code (1), error message is: Verifying signature:            Not live until 2026-12-22T09:24:22Z Verifying signature:            Not live until 2026-12-22T09:24:22Z)
+
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+Debug: Tried file "/usr/share/misc/squeekboard/keyboards/terminal/jp.yaml", but it's missing: No such file or directory (os error 2)
+Warning: Failed to load layout from Resource: terminal/jp: Missing resource, skipping
+Info: Loaded layout Path: "/usr/share/misc/squeekboard/keyboards/terminal/us.yaml"
+01:06:54.344 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 28ms, your system is too slow
+
+01:08:33.439 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 25ms, your system is too slow
+
+01:08:51.935 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 27ms, your system is too slow
+
+01:09:11.210 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 22ms, your system is too slow
+
+01:09:13.559 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: client bug: event processing lagging behind by 25ms, your system is too slow
+
+01:09:13.560 [ERROR] [libinput] event2  - 10-005d Goodix Capacitive TouchScreen: WARNING: log rate limit exceeded (5 msgs per 60min). Discarding future messages.
+
+01:09:55.045 [ERROR] [../src/server.c:199] spawned child 1021 exited with 2
+01:09:55.062 [ERROR] [../src/config/rcxml.c:1253] <snapping><range> is deprecated. Use <snapping><range inner="" outer=""> instead.
+01:09:55.063 [ERROR] [../src/config/rcxml.c:1324] <windowSwitcher show="" /> is deprecated. Use <windowSwitcher><osd show="" />
+01:09:55.063 [ERROR] [../src/config/rcxml.c:1348] <windowSwitcher allWorkspaces="" /> is deprecated. Use <action name="NextWindow" workspace=""> instead.

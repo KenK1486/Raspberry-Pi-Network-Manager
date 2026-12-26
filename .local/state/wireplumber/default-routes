@@ -1,0 +1,3 @@
+[default-routes]
+alsa_card.platform-3f00b840.mailbox:output:analog-output={"channelMap":["FL", "FR"], "mute":true, "latencyOffsetNsec":0, "channelVolumes":[0.063997, 0.063997]}
+alsa_card.platform-3f00b840.mailbox:profile:output:stereo-fallback=["analog-output"]
