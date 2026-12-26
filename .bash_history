@@ -88,3 +88,60 @@ sudo nmcli connection up t-
 sudo nmcli connection up router-lan
 sudo nmcli connection up router-wan
 sudo shutdown -h now
+ls
+pwd
+sudo vi router_admin.py
+cat router_admin.py 
+python router_admin.py 
+sudo vi router_admin.py 
+sudo python router_admin.py 
+sudo vi router_admin.py 
+sudo python router_admin.py 
+sudo vi router_admin.py 
+sudo python router_admin.py 
+sudo vi router_admin.py 
+sudo python router_admin.py 
+sudo vi router_admin.py 
+git config --global user.name KenK1486
+git config --global user.email kenk181486@gmail.com
+git config list
+git init
+git add
+git commit -m "first program"
+git remote add origin https://github.com/KenK1486/Raspberry-Pi-Network-Manager
+git branch -M main
+git push -u origin main
+ping 8.8.8.8
+git --version
+git config --list
+sudo git init
+sudo git add
+sudo git add .
+sudo git commit -m "first program"
+git config --list
+sudo git branch -M main
+sudo git push -u origin main
+sudo git remote update origin https://github.com/KenK1486/Raspberry-Pi-Network-Manager.git
+sudo git remote rename origin https://github.com/KenK1486/Raspberry-Pi-Network-Manager.git
+sudo git remote add origin https://github.com/KenK1486/Raspberry-Pi-Network-Manager.git
+sudo git remote remove origin https://github.com/KenK1486/Raspberry-Pi-Network-Manager
+sudo git remote remove https://github.com/KenK1486/Raspberry-Pi-Network-Manager
+gif config --list
+git config --list
+git add .
+sudo git --version
+git remote -v
+sudo git init
+git add .
+sudo git add .
+sudo commit -m "1st program"
+sudo git commit -m "1st program"
+sudo git config --global user.email kenk181486@gmail.com
+sudo git config --global user.name KenK1486
+sudo git commit -m "1st program"
+sudo git branch -M main
+sudo git push -u origin main
+ssh -v
+ssh -V
+sudo git push -u origin main
+sudo shutdown -h now
